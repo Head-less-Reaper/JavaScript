@@ -1,0 +1,37 @@
+DOM : stands for document object programming. Its an API
+    It allows JavaScript to (manipulate) access, modify, add, or delete elements on a web page dynamically.
+
+defer is an attribute you can add to a <script> tag in HTML.
+It tells the browser:
+    Download the script immediately, but
+    Execute it only after the HTML is fully parsed (DOM is ready).
+
+WEB Element Manipulation : refers to the process of programmatically interacting with and modifying the structure, content, and style of HTML elements within a web page's Document Object Model (DOM). 
+The browser is a window object.
+
+BOM : allows JavaScript to interact with the browser window and its components.
+    screen, navigator, location
+
+We can access each element of HTML using console.log(document .getElementId("h1"))
+    document : The document object represents the entire HTML page loaded in the browser.
+
+DOM Manipulation consists of 
+    getting the element 
+    event listening like cursor movement  / hower etc
+
+DOM tree :
+
+DOM : processed elements in the document tree in memory.
+
+A node in DOM is just one piece of the webpage structure.
+
+The whole page is like a tree.
+
+Each tag, text, or comment is a node (a branch or leaf of the tree).
+
+When you select multiple elements in the DOM (for example using document.querySelectorAll), the browser gives you something called a NodeList.
+It looks like an array, but it’s not a real array — you can’t use all array methods on it directly (like .map(), .filter()).
+
+when you access a event listner an event is automatically passsed after the click event object in the function section as an args.
+
+target:is a property on the Event object that refers to the original DOM node that triggered the event — the element the user actually interacted with

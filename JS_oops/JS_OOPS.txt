@@ -1,0 +1,17 @@
+Javascript is a prototype based programming language.
+Prototype : extra properties and functionalities in any given datatype.
+    all the properties or function you try to access or inject are objects and is done by prototypes.
+    to access the properties/ values in an object you have to cal its prototype which is done by __proto__.
+
+Prototype-based programming:Prototype-based programming is a style of object-oriented programming in which classes are not explicitly defined, but rather derived by adding properties and methods to an instance of another class or, less frequently, adding them to an empty object.
+
+A constructor is a function which is used to intiallise the values in a class. There is always a single constructor in a class.
+
+Object.create(proto,propertiesofobject) :It is a method in js that creates a new object and sets its prototype to the object ypu passed in.
+
+Object.create(proto): the newly created object inherits all the properties of proto via prototypal chain.
+
+Object.defineProperty(obj, prop, descriptor):static method defines a new property directly on an object, or modifies an existing property on an object, and returns the object.
+
+This: It is a special keyword used for execution context , or refers to the object currently calling a function.
+    to view window execution context we use: console.log(this).

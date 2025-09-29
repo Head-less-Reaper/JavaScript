@@ -1,0 +1,28 @@
+asynchronous : havinga a pause.
+    used in:
+        network calls
+        read/write files
+        timer function.
+
+JS can't run timer functions.
+
+we have to take help of browser and node or some execution engine to execute this asynchronous behaviour.
+
+code -> call stack -> execution environment
+            |      async fn     |
+            v                   v
+        event loop   <-    queue {fast /general}
+
+A closure is when a function remembers the variables from its outer scope, even after that outer function has finished running.
+
+Promise : represents the eventual completion (or failure) of an asynchronous operation and its resulting value.
+    It helps us to create custom asynchronous data.
+    returns value like synchronus methods.
+    promise has 3 states : pending , fullfilled and rejected.
+
+This context only works if its stored in same memory location if its assigned to anew memory location you have to manuaally bind the context.
+
+await Keyword
+    Can only be used inside an async function.
+    Pauses the function until the Promise resolves or rejects.
+    Makes code look synchronous.

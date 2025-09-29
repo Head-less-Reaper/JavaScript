@@ -1,0 +1,128 @@
+JavaScript --> First known as LiveScript.
+    Previously called ECMA script.
+    JS is a programming language that was primarly designed to create a dynamic and interactive websites using first-class function.
+    It is an interpreter language.
+    First-class function: functions are treated as variables.
+
+V8: Its a Google open source high performance JavaScript and web-assembly engine written in C++.
+    V8's core job is to take JavaScript code, parse it, and convert it directly into machine code that your computer can execute, enabling very fast performance for both web browsers and server-side applications
+
+Node.js: Its a open source cross platform JS runtime environment.
+
+JIT compiler : it converts your source code into byte code which is not executed but it is in a form where it can be more fastly executed than your source code.
+
+Tokenisation: It is the process of breaking string of charecters into sequence of smaller meaningful units which is called tokens.p
+
+alert:
+typeof:
+
+JS variable: Its a container that stores the information. Its a memory placeholder.
+    Its syntax is: var variable_name=value;
+
+JS let: the variable is only accessible within the nearest enclosing curly braces.
+    Its value can be overwritten.
+    It is a block scope.
+
+JS const: values declared under the const can't be overwritten.
+
+String: Its a sequence of characteres.
+    length: variable.length;
+    slicing: variable.slice(x,y);
+    toUpperCase: variable.toUpperCase;
+    toLowerCase: variable.toLowerCase;
+
+Function: Set of reusable block of code which performs a specific task.
+    Syntax: function function_name()
+            {
+                //code
+            }
+
+console.log(): Is a static method which outputs the info in the console.
+    It is only displayed to dev not the user.
+
+process.stdout.write("hello");  //no new line printed.
+
+DataTypes -->
+    bigInt: used to store large values.
+    Undefined: It is not defined but may be defined in future.
+    null:Holds no value.
+    Symbol: every value stored under this data type is unique even if both of them are same
+    String:
+    Object:
+    Number:
+
+increment = number++ ;  //here the value is printed first then incremented 
+increment = ++number ;  //here the value is incremented first and afterwards printed
+we can do similar for decrement.
+
+//comparison
+// == -> equalto
+// != -> notequalto
+let a=4
+let b=7
+console.log(a==b);  //false
+
+//logical operations
+/*
+&& -> and
+|| -> or
+! -> reverse
+*/ 
+
+Data Types --> the type of data which can be stored in a variable.
+
+Primitive: String , number , boolean , null , undefined , Symbol
+Non-Primitive (functional ): arrays , functions , objects.
+
+*Everything is an object in JS*
+new --> In JavaScript, the new keyword is used to create an instance of a user-defined object type or of one of the built-in object types that have a constructor function.
+
+Object --> In JavaScript, an object is a standalone data structure used to store collections of related data and more complex entities. 
+    It consists of properties, which are key-value pairs, where each key is a string (or symbol) that identifies the property, and the value can be any data type including primitives, functions (called methods), or even other objects
+    Syntax:
+    let obj = {
+        //key value pair
+    }
+    
+loops in JS --> It executes a set line of statements until a certain condition is fulfilled.
+
+    while:
+    do/while:
+    for:
+    for/in:
+    for/of:
+    for Each:
+
+Function --> it is composed a sequence of statements called function body.
+    Values can be passed in the function via parameters and it returns the value.
+
+Syntax:
+    function function_name (parameters){    //parameters are placeholder
+        //function body
+        return statement;
+    }
+
+.
+
+Function Closure : When a function is defined inside another function, it forms a closure.
+    The inner function has access to:
+    1. Its own scope (variables defined within it).
+    2. The outer function's scope (variables and functions defined in the outer function).
+    3. Global scope (variables defined outside any function).
+
+Arrays:
+    adding value: array.push(value);
+    remove value: array.pop();
+    hard copy: array.slice(); or [...array]
+    concatenation: array1.concat(array2);
+    length: array.length;
+    element : array.include(element)
+
+loops:
+    for in used for objects
+    for of used for arrays.
+    for each is used for arrys.
+        array.forEach(function(key){
+            
+        })
+
