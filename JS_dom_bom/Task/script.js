@@ -17,7 +17,7 @@ document.getElementById("changeOrder").addEventListener('click',function () {
     let cab = document.getElementById("coffeeType")
     cab.textContent="Espresso"
     //you can also add style 
-    cab.style.color="brown"
+    cab.style.color="brown" 
     cab.style.padding="1rem"
 })
 

@@ -35,3 +35,5 @@ It looks like an array, but it’s not a real array — you can’t use all arra
 when you access a event listner an event is automatically passsed after the click event object in the function section as an args.
 
 target:is a property on the Event object that refers to the original DOM node that triggered the event — the element the user actually interacted with
+
+classList is a built-in property in JavaScript that lets you easily view, add, remove, or toggle CSS classes on an HTML element.

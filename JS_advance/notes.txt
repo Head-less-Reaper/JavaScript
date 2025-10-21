@@ -26,3 +26,5 @@ await Keyword
     Can only be used inside an async function.
     Pauses the function until the Promise resolves or rejects.
     Makes code look synchronous.
+
+REst Parameters = ...args as it allows function to accept any values in an array and also passes indivisual single value rather than passing all values as a single array.

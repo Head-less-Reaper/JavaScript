@@ -1,6 +1,6 @@
 function promise(){
     
-    return new  Promise((resolve,reject)=>{
+    return new  Promise((resolve,reject)=>{ //it only erssolve and reject a value once
         setTimeout(() => {
             let obj = false;
             if(obj){
@@ -9,7 +9,7 @@ function promise(){
             else{
                 reject( new Error("errorrrrrrrrrrrrrrrrrrrr.."))
             }
-        }, 4000);
+        }, 1000);
     })
 }
 

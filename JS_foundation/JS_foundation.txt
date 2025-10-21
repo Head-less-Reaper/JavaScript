@@ -125,4 +125,7 @@ loops:
         array.forEach(function(key){
             
         })
+    for each loops can't return a value.
+    
+a built-in array method in JavaScript that lets you create a new array by keeping only the elements that meet a certain condition.
 
